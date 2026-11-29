@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birds List — GameSilkies &amp; Flock Records</title>
+  <meta name="author" content="José António Flor de Sousa (OzFlor)">
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --text: #182220;
+      --muted: #556662;
+      --accent: #0f766e;
+      --border: #dce4e1;
+      --warn-bg: #fef3c7;
+      --warn-border: #f59e0b;
+      --warn-text: #78350f;
+      --deceased-bg: #f3f4f6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 1.25rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .banner {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 0.85rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    header h1 {
+      margin: 0 0 1.25rem 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    section h2 {
+      font-size: 1.35rem;
+      margin: 0 0 0.9rem 0;
+      color: #0b4f4a;
+      background: #e6f4f1;
+      padding: 0.5rem 0.85rem;
+      border-radius: 6px;
+    }
+
+    .bird-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .bird-card.deceased {
+      background: var(--deceased-bg);
+      opacity: 0.9;
+    }
+
+    .bird-card h3 {
+      margin: 0 0 0.35rem 0;
+      font-size: 1.08rem;
+      color: var(--text);
+    }
+
+    .bird-card p {
+      margin: 0.25rem 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .bird-card ul {
+      margin: 0.35rem 0 0 1.2rem;
+      padding: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .meta {
+      display: inline-block;
+      margin-top: 0.35rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      background: #eef2f1;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 2px solid var(--border);
+      margin: 2rem 0;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="banner">UNDER CONSTRUCTION...</div>
+
+    <header>
+      <h1>Birds</h1>
+    </header>
+
+    <section id="gamefowls">
+      <h2>Gamefowls</h2>
+
+      <article class="bird-card">
+        <h3>Tchétché (the smart leader)</h3>
+        <p>She is the first acquired Gamehen ~4 weeks old brought in Jan/Feb 2021.</p>
+        <ul>
+          <li>always leader to present day. Only lost leadership ~2 weeks for Didi.</li>
+        </ul>
+      </article>
+
+      <article class="bird-card">
+        <h3>Pequenina hen (isolated and slow development)</h3>
+      </article>
+
+      <article class="bird-card deceased">
+        <h3>Jóli hen (oviduct issues)</h3>
+        <span class="meta">DOD: 24/11/26</span>
+      </article>
+
+      <article class="bird-card">
+        <h3>Pipi hen (the devil)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>Branquinho rooster (neck injury/neurologic)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>Bico Preto rooster (double neck injury/neurologic, baby molester, food stealer)</h3>
+      </article>
+    </section>
+
+    <section id="silkies">
+      <h2>Silkies</h2>
+
+      <article class="bird-card">
+        <h3>Bob rooster (old boy)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>Patrícia hen (the bleeding bird)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>David rooster (my boy, Alex brother)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>Alex rooster (my boy, David brother)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>Rai hen (reborn)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>Gamy ID Gamy2 rooster (symbolic Gamy ID Gamy1 hatched same day Gamy die)</h3>
+      </article>
+
+      <article class="bird-card">
+        <h3>Red October ID Silkie1 (runs from me, but once caught stays very easily with me)</h3>
+      </article>
+    </section>
+
+    <hr>
+
+    <section id="gamesilkies">
+      <h2>GameSilkies</h2>
+
+      <article class="bird-card">
+        <h3>Alpha Phoenix ID Gamy3 rooster (1st F1 Phoenix)</h3>
+        <span class="meta">DOB 13 Jun 2026</span>
+      </article>
+
+      <article class="bird-card">
+        <h3>Beta Phoenix ID Gamy4 hen (2nd F1 Phoenix)</h3>
+        <p>Alternative names: Vasco da Gama, Vasquinho</p>
+        <span class="meta">DOB 14 Jun 2026</span>
+      </article>
+
+      <article class="bird-card">
+        <h3>Gamma Phoenix ID Gamy5 rooster</h3>
+        <p>(3rd F1 Phoenix)</p>
+        <span class="meta">DOB 14 Jul 2026</span>
+      </article>
+    </section>
+
+    <footer>
+      Temporary flock directory &mdash; José António Flor de Sousa (OzFlor)
+    </footer>
+  </div>
+</body>
+</html>
